@@ -1,208 +1,435 @@
-# 👋 Salut, je suis Reda Bel Moqadem
-
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Développeur+Full+Stack+%26+Mobile;Diplômé+OFPPT+Rabat;Passionné+par+l'Innovation)
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:redabelmoqadem8@gmail.com)
-  [![Phone](https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212676476694)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Reda%20Bel%20Moqadem&fontSize=50&fontAlignY=35&desc=D%C3%A9veloppeur%20Full%20Stack%20%26%20Mobile&descAlignY=55&descAlign=50&animation=twinkling" width="100%"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&lines=Bienvenue+sur+mon+Profil+GitHub+!;D%C3%A9veloppeur+Full+Stack+%26+Mobile;Passionn%C3%A9+par+l'Innovation+Digitale;Dipl%C3%B4m%C3%A9+OFPPT+%7C+%C3%89tudiant+ISMAGI;Bas%C3%A9+%C3%A0+Rabat,+Maroc" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
+  </a>
+  <a href="mailto:redabelmoqadem8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email"/>
+  </a>
+  <a href="tel:+212676476694">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366" alt="WhatsApp"/>
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 
 </div>
 
 ---
 
-## 🚀 À propos de moi
+## 🎯 À Propos de Moi
 
-Développeur Full Stack & Mobile diplômé de l'**OFPPT Hay Nahda** (D.T.S en Développement Digital). Actuellement en cycle Licence à l'**ISMAGI Rabat**, je possède des compétences solides en développement web, mobile et en gestion de bases de données.
-
-🎯 **Objectif :** Concevoir des solutions numériques modernes, performantes et adaptées aux besoins des utilisateurs, avec un focus sur l'optimisation des systèmes numériques.
-
----
-
-## 💻 Stack Technique
-
-### Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap,vite" />
-</p>
-
-### Backend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />
-</p>
-
-### Bases de données
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-### Outils & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-## 📊 Statistiques GitHub
-
-<div align="center">
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VOTRE_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-  
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VOTRE_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=VOTRE_USERNAME&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🎯 Projets Phares
-
-### 🧠 Quiz Interactif avec Consommation d'API
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat&logo=redux&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-
-- 🎮 Quiz dynamique avec intégration d'API externe
-- ⚡ Gestion d'état avec Redux
-- 📱 Interface responsive et intuitive
-- 🎨 Design moderne avec Bootstrap
-
-### 🎉 Application de Gestion des Salles de Fêtes
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat&logo=laravel&logoColor=white)
-
-- 📅 Système de réservation de salles
-- 🔍 Suivi des disponibilités en temps réel
-- 👥 Administration des événements
-- 💼 Interface moderne et responsive
-
-### 📱 Mini-Facebook - Application MERN Stack
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-
-- 👤 Création de comptes et gestion de profils
-- 📝 Publication de posts et commentaires
-- ❤️ Système de likes
-- 🔐 Authentification JWT sécurisée
-- 🎨 Interface moderne avec Tailwind CSS
-
-### ☕ Site Web pour Café Local
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-
-- 🌐 Site vitrine moderne et responsive
-- 📋 Présentation des services
-- 🎨 Design élégant et professionnel
-
----
-
-## 🎓 Formation & Parcours
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
 ```javascript
 const redaBelMoqadem = {
-  formation: {
-    enCours: "Licence en Développement Web et Mobile - ISMAGI Rabat (2025-2026)",
-    diplome: "D.T.S en Développement Digital - OFPPT Hay Nahda (2023-2025)",
-    baccalaureat: "Sciences Physiques - Mention Bien (2023)"
-  },
-  experience: {
-    stage: "Stagiaire Développeur Web - ICESCO Rabat (2025)",
-    missions: [
-      "Développement site web institutionnel",
-      "Création pages avec ReactJS, Vite, Tailwind CSS",
-      "Implémentation fonctionnalités d'envoi d'emails",
-      "Collaboration pour qualité et accessibilité"
+    role: "🚀 Full Stack & Mobile Developer",
+    location: "📍 Rabat, Maroc 🇲🇦",
+    education: {
+        current: "🎓 Licence - ISMAGI Rabat (2025-2026)",
+        diploma: "📜 D.T.S Développement Digital - OFPPT (2023-2025)",
+        bac: "🏆 Baccalauréat Sciences Physiques - Mention Bien"
+    },
+    experience: {
+        internship: "💼 ICESCO Rabat - Développeur Web (2025)",
+        skills: "Full Stack, MERN, Laravel, Mobile Dev"
+    },
+    currentFocus: [
+        "💻 Développement Web & Mobile",
+        "🎨 UI/UX Design",
+        "🔐 Sécurité Applicative",
+        "⚡ Performance Optimization"
     ],
-    autre: "Gestion des stocks - Chez Yassine (2023-2024)"
-  },
-  localisation: "Rabat, Hay Nahda 1 🇲🇦",
-  contact: {
-    email: "redabelmoqadem8@gmail.com",
-    phone: "+212 676 476 694"
-  }
+    lifePhilosophy: "✨ Transformer les idées en solutions digitales",
+    funFact: "☕ Je transforme le café en code !"
 };
 ```
 
+<br clear="right"/>
+
 ---
 
-## 📈 Activité de Développement
+## 🛠️ Technologies & Outils
 
 <div align="center">
-  
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=VOTRE_USERNAME&theme=tokyo-night&hide_border=true&area=true)
+
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap,vite&theme=dark&perline=8" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python&theme=dark&perline=5" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
+
+### 🗄️ Bases de Données
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase&theme=dark&perline=4" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
+
+### 🔧 Outils & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark&perline=6" />
+</p>
 
 </div>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
 ---
 
-## 🌱 Actuellement en apprentissage
+## 📊 Mes Compétences en Chiffres
 
-- 🔥 Perfectionnement en React et architecture MERN
-- 📱 Développement d'applications mobiles
-- 🎨 Design UI/UX et accessibilité web
-- ⚡ Optimisation des performances web
-- 🔐 Sécurité des applications web
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="80"><br>
+<b>Frontend</b><br>
+<progress value="85" max="100"></progress><br>
+85%
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="80"><br>
+<b>Backend</b><br>
+<progress value="80" max="100"></progress><br>
+80%
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80"><br>
+<b>Mobile</b><br>
+<progress value="75" max="100"></progress><br>
+75%
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="80"><br>
+<b>Database</b><br>
+<progress value="80" max="100"></progress><br>
+80%
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+---
+
+## 🚀 Projets Phares
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧠 Quiz Interactif avec API
+
+<img src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" width="400">
+
+**Stack:** React • Redux • Bootstrap • API REST
+
+✨ **Caractéristiques:**
+- Quiz dynamique avec API externe
+- Gestion d'état Redux optimisée
+- Design responsive et moderne
+- Expérience utilisateur fluide
+
+</td>
+<td width="50%">
+
+### 🎉 Gestion Salles de Fêtes
+
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="400">
+
+**Stack:** Laravel • Tailwind • Blade • MySQL
+
+✨ **Caractéristiques:**
+- Système de réservation intelligent
+- Disponibilités en temps réel
+- Interface admin complète
+- Design professionnel et épuré
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 Mini-Facebook MERN
+
+<img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="400">
+
+**Stack:** MongoDB • Express • React • Node.js
+
+✨ **Caractéristiques:**
+- Authentification JWT sécurisée
+- Système de posts et commentaires
+- Interactions sociales (likes)
+- UI moderne avec Tailwind
+
+</td>
+<td width="50%">
+
+### ☕ Site Web Café Local
+
+<img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" width="400">
+
+**Stack:** HTML5 • CSS3 • Bootstrap • JavaScript
+
+✨ **Caractéristiques:**
+- Site vitrine responsive
+- Présentation services
+- Design élégant et moderne
+- Performance optimale
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ---
 
 ## 💼 Expérience Professionnelle
 
-### 🏢 Stagiaire Développeur Web - ICESCO, Rabat (2025)
-- Développement et mise à jour du site web institutionnel
-- Création de pages et intégration de templates (ReactJS, Vite, Tailwind CSS)
-- Implémentation de fonctionnalités d'envoi d'emails
-- Collaboration pour assurer qualité, accessibilité et cohérence visuelle
+<div align="center">
 
-### 📦 Gestion des stocks - Chez Yassine (2023-2024)
-- Gestion des stocks et approvisionnement
-- Organisation de l'espace de stockage
-- Vérification et gestion des retours produits
+<table>
+<tr>
+<td width="50%" align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/216649426-3a2a9c47-c16e-496b-8a4f-0ea3ff2fb02c.gif" width="80">
+
+### 🏢 ICESCO - Rabat
+**Stagiaire Développeur Web (2025)**
+
+🔹 Développement site institutionnel  
+🔹 ReactJS, Vite, Tailwind CSS  
+🔹 Fonctionnalités d'emailing  
+🔹 Assurance qualité et accessibilité  
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif" width="80">
+
+### 📦 Chez Yassine
+**Gestion des Stocks (2023-2024)**
+
+🔹 Gestion stocks et approvisionnement  
+🔹 Organisation espace stockage  
+🔹 Suivi et gestion retours produits  
+🔹 Optimisation des processus  
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+---
+
+## 🎓 Formation & Parcours Académique
+
+<div align="center">
+
+```mermaid
+%%{init: {'theme':'dark', 'themeVariables': { 'primaryColor':'#00D9FF'}}}%%
+timeline
+    title 📚 Mon Parcours Académique & Professionnel
+    2023 : 🏆 Baccalauréat Sciences Physiques
+         : Mention Bien
+    2023-2025 : 📜 D.T.S Développement Digital
+              : OFPPT Hay Nahda - Rabat
+              : Formation complète Full Stack
+    2025 : 💼 Stage ICESCO
+         : Développeur Web ReactJS
+         : Projet site institutionnel
+    2025-2026 : 🎓 Licence Développement Web & Mobile
+              : ISMAGI Rabat
+              : Spécialisation avancée
+```
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100%">
+
+---
+
+## 🌱 En Cours d'Apprentissage
+
+<div align="center">
+
+<table>
+<tr>
+<td width="25%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100"><br>
+<b>React Avancé</b><br>
+<sub>Architecture MERN<br>Hooks & Context API<br>Performance</sub>
+</td>
+<td width="25%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100"><br>
+<b>Mobile Dev</b><br>
+<sub>React Native<br>Applications Natives<br>Cross-platform</sub>
+</td>
+<td width="25%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100"><br>
+<b>UI/UX Design</b><br>
+<sub>Accessibilité Web<br>Design System<br>User Experience</sub>
+</td>
+<td width="25%" align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="100"><br>
+<b>Performance</b><br>
+<sub>Optimisation Web<br>SEO<br>Best Practices</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+---
+
+## 🎯 Points Forts
+
+<div align="center">
+
+| 💪 Compétence | 📈 Niveau | 🎯 Expérience |
+|--------------|----------|--------------|
+| **React & Redux** | ⭐⭐⭐⭐⭐ | 2 ans |
+| **Laravel & PHP** | ⭐⭐⭐⭐⭐ | 2 ans |
+| **Node.js & Express** | ⭐⭐⭐⭐ | 1.5 ans |
+| **MongoDB & MySQL** | ⭐⭐⭐⭐ | 2 ans |
+| **Tailwind CSS** | ⭐⭐⭐⭐⭐ | 2 ans |
+| **Git & GitHub** | ⭐⭐⭐⭐⭐ | 2 ans |
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ---
 
 ## 🤝 Collaboration & Opportunités
 
-Je suis toujours ouvert à :
-- 💼 Des opportunités professionnelles
-- 🚀 Des projets open source innovants
-- 🤝 Des collaborations techniques
-- 💡 Des discussions sur les nouvelles technologies
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="400">
+
+<br><br>
+
+### 🌟 Je suis ouvert à :
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="80"><br>
+<b>Opportunités<br>Professionnelles</b><br>
+<sub>CDI, CDD, Freelance</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="80"><br>
+<b>Projets<br>Open Source</b><br>
+<sub>Contributions innovantes</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="80"><br>
+<b>Collaborations<br>Techniques</b><br>
+<sub>Partage de connaissances</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://user-images.githubusercontent.com/74038190/216122003-15ace340-b8ac-4068-94b1-d9a37fd93ac8.png" width="80"><br>
+<b>Mentorat &<br>Networking</b><br>
+<sub>Apprendre ensemble</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ---
 
-## 📫 Me contacter
+## 📫 Contactez-Moi
 
 <div align="center">
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Reda_Bel_Moqadem-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-  [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-  [![Email](https://img.shields.io/badge/Email-redabelmoqadem8@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:redabelmoqadem8@gmail.com)
-  [![Phone](https://img.shields.io/badge/Phone-+212_676_476_694-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212676476694)
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="200">
+
+<br><br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Reda_Bel_Moqadem-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5)](https://www.linkedin.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/)
+[![Email](https://img.shields.io/badge/Email-redabelmoqadem8@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836)](mailto:redabelmoqadem8@gmail.com)
+[![Phone](https://img.shields.io/badge/WhatsApp-+212_676_476_694-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366)](tel:+212676476694)
+
+<br>
+
+### 💭 Citation Inspirante du Jour
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 
 </div>
 
 ---
 
 <div align="center">
-  
-  ### 💭 Citation du jour
-  
-  ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-  
-  ---
-  
-  **⭐ N'hésitez pas à explorer mes projets et à me contacter !**
-  
-  ![Visitor Count](https://profile-counter.glitch.me/VOTRE_USERNAME/count.svg)
-  
-  <sub>Fait avec ❤️ et beaucoup de ☕ au Maroc 🇲🇦</sub>
+
+## 🎯 Ma Philosophie de Code
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+
+```javascript
+while (alive) {
+    eat();
+    sleep();
+    code();
+    innovate();
+    repeat();
+}
+
+// "Le code propre commence par une pensée claire"
+// - Reda Bel Moqadem
+```
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+### ⭐ Merci de visiter mon profil ! ⭐
+
+<img src="https://komarev.com/ghpvc/?username=redabelmoqadem&label=Visiteurs&color=0e75b6&style=for-the-badge" alt="Profile views" />
+
+<br><br>
+
+**📌 N'oubliez pas de mettre une étoile ⭐ sur mes projets si vous les trouvez utiles !**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
+<sub>Fait avec ❤️ et beaucoup de ☕ au Maroc 🇲🇦</sub>
 
 </div>
