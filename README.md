@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Reda%20Bel%20Moqadem&fontSize=50&fontAlignY=35&desc=D%C3%A9veloppeur%20Full%20Stack%20%26%20Mobile&descAlignY=55&descAlign=50&animation=twinkling" width="100%"/>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&lines=Bienvenue+sur+mon+Profil+GitHub+!;D%C3%A9veloppeur+Full+Stack+%26+Mobile;Passionn%C3%A9+par+l'Innovation+Digitale;Dipl%C3%B4m%C3%A9+OFPPT+%7C+%C3%89tudiant+ISMAGI;Bas%C3%A9+%C3%A0+Rabat,+Maroc" alt="Typing SVG" />
